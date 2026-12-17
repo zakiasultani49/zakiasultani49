@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Zakia Sultani 👋
 
-<!--
-**zakiasultani49/zakiasultani49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science student passionate about programming, software development, web technologies, and learning new technologies.
+
+### 🎓 Education
+- Field: Computer Science
+- Expected Graduation: In 2 Years
+
+### 💻 Technical Skills
+- Python
+- Java
+- HTML & CSS
+- JavaScript
+- MySQL
+- Git & GitHub
+
+### 🚀 Areas of Interest
+- Software Development
+- Web Development
+- Database Management
+- Artificial Intelligence
+- Open Source Projects
+- Technology and Innovation
+
+### 📂 My Projects
+- Python Student Management System
+
+### 🌱 Currently Learning
+- Advanced Programming
+- Web Development
+- Software Engineering
+- English Language
+
+### 🎯 My Goal
+To become a skilled software developer, contribute to international technology projects, and continue learning through global educational opportunities.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/zakiasultani49
+
+---
+⭐ Thank you for visiting my profile!
