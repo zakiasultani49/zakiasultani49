@@ -17,7 +17,11 @@ I am a Computer Science student passionate about programming, software developme
 - JavaScript
 - MySQL
 - Git & GitHub
+### 🛠️ Technologies & Tools
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode" />
+</p>
 ### 🚀 Areas of Interest
 - Software Development
 - Web Development
